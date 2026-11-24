@@ -1,0 +1,23 @@
+print('Bem-vindo ao gerador de crachá')
+print()
+
+print('Por favor, insira as seguintes informações:')
+print()
+
+nome = input('Nome: ')
+sobrenome = input('Sobrenome: ')
+email = input('E-mail: ').lower()
+telefone = input('Telefone: ')
+cargo = input('Cargo: ')
+numero_identificacao = input('Número de identificação: ')
+
+print()
+print('O crachá de identificação é:')
+print('----------------------------------------')
+print(f'{sobrenome.upper()},{nome.capitalize()}')
+print(cargo.title())
+print(f'Número de identificação: {numero_identificacao}')
+print()
+print(email)
+print(telefone)
+print('----------------------------------------')
